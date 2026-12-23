@@ -25,7 +25,7 @@ tags:
 - macos
 - windows
 affiliation: none
-notes: Maintainer disclosure — submitted by Sophon LLC. Signed desktop builds for macOS (Apple-notarized) and Windows (Authenticode code-signed); security details at https://heycue.io/security. Featured in Google DeepMind Gemmaverse. Marked tos: caution per CURATION.md because https://heycue.io/terms permits account suspension without prior notice for violations.
+notes: "Disclosure: submitted by Sophon LLC. Signed macOS (notarized) and Windows (Authenticode) builds; security details at https://heycue.io/security. Featured in Google DeepMind Gemmaverse. Marked tos: caution because https://heycue.io/terms permits suspension without prior notice for violations."
 watch:
   url: https://heycue.io/pricing
   contains:
@@ -36,10 +36,10 @@ last_verified: null
 added: '2026-12-23'
 evidence:
 - url: https://heycue.io/pricing
-  quote: "Cue Free Voice dictation and daily AI credits. $0 free to start · 200 AI credits/day"
-  note: Official pricing page confirming $0 Free plan with voice dictation and 200 AI credits/day.
+  quote: "Cue Free Voice dictation and daily AI credits. $0 free to start Cue is free to start · 200 AI credits/day"
+  note: Official pricing page confirming the Free plan includes voice dictation and 200 AI credits/day.
   checked: '2026-12-23'
 - url: https://deepmind.google/models/gemma/gemmaverse/cue-ai/
-  quote: "Cue AI"
+  quote: "By running Gemma 4 E4B locally for dictation, Cue cut latency by 44%, increased feature usage by 30%, and dropped marginal inference costs to zero"
   note: Google DeepMind Gemmaverse technical case study on Cue's on-device Gemma dictation polishing.
   checked: '2026-12-23'
