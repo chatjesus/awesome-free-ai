@@ -1,0 +1,45 @@
+id: cue-by-sophon
+name: Cue by Sophon
+category: audio
+url: https://heycue.io
+signup_url: https://heycue.io/pricing
+summary: Free desktop voice dictation and daily AI credits on macOS and Windows (200 AI credits/day on the Free plan).
+summary_i18n:
+  zh-CN: macOS 与 Windows 桌面端免费语音输入与每日 200 AI 积分（Free 套餐 $0 起步）。
+  id: Dikte suara desktop gratis dan 200 kredit AI harian di macOS dan Windows pada paket Free.
+free_type: permanent
+limits: 200 AI credits/day
+access:
+- app
+requires:
+  account: true
+  credit_card: false
+  phone: null
+commercial_use: null
+tos: ok
+data_use: On-device Gemma model handles local dictation polishing where supported; cloud AI tasks use the user account per https://heycue.io/privacy.
+tags:
+- speech-to-text
+- voice-dictation
+- meeting-notes
+- macos
+- windows
+affiliation: none
+notes: Maintainer disclosure — submitted by Sophon LLC. Signed desktop builds for macOS (Apple-notarized) and Windows (Authenticode code-signed); security details at https://heycue.io/security. Featured in Google DeepMind Gemmaverse.
+watch:
+  url: https://heycue.io/pricing
+  contains:
+  - Cue Free
+  - 200 AI credits/day
+status: unverified
+last_verified: null
+added: '2026-12-23'
+evidence:
+- url: https://heycue.io/pricing
+  quote: "Cue Free Voice dictation and daily AI credits. $0 free to start · 200 AI credits/day"
+  note: Official pricing page confirming $0 Free plan with voice dictation and 200 AI credits/day.
+  checked: '2026-12-23'
+- url: https://deepmind.google/models/gemma/gemmaverse/cue-ai/
+  quote: "Cue AI"
+  note: Google DeepMind Gemmaverse technical case study on Cue's on-device Gemma dictation polishing.
+  checked: '2026-12-23'
